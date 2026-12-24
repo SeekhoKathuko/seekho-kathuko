@@ -1,0 +1,31 @@
+name: Question about a lesson
+description: Stuck? Ask here and we will explain in plain words.
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: Which lesson?
+      placeholder: "Python Lesson 3: Decisions"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What did you try, and what happened? Paste your code and the full error message.
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version and computer
+      placeholder: "Python 3.13 on Windows 11"
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Safety check
+      options:
+        - label: I have not pasted any password, API key, OTP or private data.
+          required: true

@@ -1,0 +1,24 @@
+name: Lesson request
+description: Ask us to cover a topic or a real work problem.
+title: "[Request] "
+labels: ["lesson request"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: "Reading Excel files in Python"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Your real situation
+      description: Tell us the real task at work or study. Real examples make better lessons.
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Your level
+      options: [Beginner, Intermediate, Advanced]

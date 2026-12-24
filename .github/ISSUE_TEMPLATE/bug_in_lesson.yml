@@ -1,0 +1,19 @@
+name: Bug in a lesson
+description: Found wrong code, wrong output or a typo? Tell us.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Lesson and example
+      placeholder: "Python Lesson 2, example_05.py"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: What you expected, and what you got.
+    validations:
+      required: true
